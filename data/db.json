@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Tapasya",
+      "totalPoints": 0,
+      "createdAt": "2026-02-23T14:11:09.123Z"
+    },
+    {
+      "id": 2,
+      "name": "Mannat",
+      "totalPoints": 0,
+      "createdAt": "2026-02-23T14:11:34.477Z"
+    }
+  ],
+  "tasks": [],
+  "milestones": [
+    {
+      "id": 1,
+      "userId": 2,
+      "title": "Aws Exam",
+      "achieved": false,
+      "createdAt": "2026-02-24T06:59:13.542Z",
+      "achievedAt": null
+    }
+  ],
+  "notes": []
+}

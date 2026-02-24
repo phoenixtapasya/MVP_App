@@ -1,0 +1,16 @@
+{
+  "name": "study-duel-friendly-learning-tracker",
+  "version": "0.1.0",
+  "description": "Study Duel – Friendly Learning Tracker (minimal MVP)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
